@@ -1,193 +1,186 @@
-<!-- Futuristic profile README for Yuvi-007. Update this file as projects evolve. -->
+<!-- Futuristic profile README for Yuvi-007 -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:312E81,100:2563EB&height=230&section=header&text=Yuvraj%20Bidarkote&fontSize=42&fontColor=F8FAFC&animation=twinkling&fontAlignY=36&desc=AI%20%2F%20GenAI%20%7C%20LLM%20Systems%20%7C%20Builder&descAlignY=58&descSize=16" alt="Animated banner: Yuvraj Bidarkote — AI / GenAI, LLM Systems, Builder" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B16,45:172554,100:6D28D9&height=220&section=header&text=YUVRAJ%20BIDARKOTE&fontSize=39&fontColor=F8FAFC&fontAlignY=37&animation=twinkling&desc=AI%20%2F%20GenAI%20%20%E2%80%A2%20%20LLM%20SYSTEMS%20%20%E2%80%A2%20%20BUILDER&descSize=15&descAlignY=59" alt="Yuvraj Bidarkote — AI and GenAI developer" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://readme-typing-svg.demolab.com/demo/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=850&color=8B5CF6&center=true&vCenter=true&width=900&lines=Exploring+Generative+AI+and+LLM+Systems;Building+RAG+and+Evidence-Grounded+Applications;Experimenting+with+AI+Security+and+Evaluation;Turning+Ideas+Into+Working+Software" alt="Animated introduction: Generative AI, RAG, AI security, and software building" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=900&color=67E8F9&center=true&vCenter=true&width=850&lines=Building+useful+AI+systems%2C+not+just+demos.;Exploring+LLM+reliability+%26+AI+security.;Retrieval.+Evaluation.+Guardrails.+Engineering.;Curiosity+in+%E2%86%92+Code+out." alt="Animated developer introduction" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/Yuvi-007"><img src="https://img.shields.io/badge/GitHub-Yuvi--007-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
-  <img src="https://img.shields.io/badge/Focus-AI%20%2F%20GenAI-7C3AED?style=for-the-badge" alt="Focus: AI and GenAI" />
-  <img src="https://img.shields.io/badge/Building-LLM%20%7C%20RAG%20%7C%20AI%20Security-2563EB?style=for-the-badge" alt="Building with LLMs, RAG, and AI security" />
+  <a href="https://github.com/Yuvi-007"><img src="https://img.shields.io/badge/GitHub-Yuvi--007-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20GenAI-6D28D9?style=for-the-badge" alt="AI and GenAI" />
+  <img src="https://img.shields.io/badge/INTERESTS-LLMs%20%7C%20RAG%20%7C%20AI%20Security-0E7490?style=for-the-badge" alt="LLMs, RAG and AI security" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Yuvi-007?tab=repositories"><img src="https://img.shields.io/badge/Explore-Repositories-7C3AED?style=flat-square&logo=github" alt="Explore repositories" /></a>
+  &nbsp;
+  <a href="https://github.com/Yuvi-007?tab=overview"><img src="https://img.shields.io/badge/View-Profile-0891B2?style=flat-square&logo=github" alt="View GitHub profile" /></a>
 </p>
 
 ---
 
-## `whoami` 👋
+## 01 / ABOUT 👋
 
-Hey! I'm **Yuvraj Bidarkote**, a Computer Science graduate (B.Tech, 2026) who enjoys building things at the intersection of **Artificial Intelligence, software engineering, and data**.
+I'm **Yuvraj Bidarkote**, a Computer Science graduate (B.Tech, 2026), currently pursuing **PGCP in Big Data Analytics at C-DAC**. I'm interested in building practical software at the intersection of **Generative AI, LLM reliability, security, and full-stack engineering**.
 
-I'm especially interested in how to make AI systems more useful, reliable, and secure. I like going beyond a quick demo: understanding the problem, testing edge cases, tracing failures, and improving the system one iteration at a time.
+I enjoy taking an idea from problem definition to a working system: designing the API, connecting the data layer, building the interface, writing tests, and investigating the edge cases that expose weaknesses.
 
-- 🧠 Exploring **Generative AI, LLM applications, RAG, and prompt engineering**
-- 🛡️ Interested in **LLM evaluation, adversarial red-teaming, and AI guardrails**
-- 🔎 Building around **evidence retrieval, hallucination checks, and answer verification**
-- 🧰 Enjoying the full-stack side too: **Python APIs, React interfaces, databases, and CI**
-- 🌱 Currently strengthening my foundations in **data engineering and cloud technologies**
+- 🧠 **AI engineering:** LLM applications, prompt design, RAG, and answer verification.
+- 🛡️ **AI security:** adversarial testing, prompt-injection defenses, and guardrails.
+- 🔎 **Retrieval & evaluation:** evidence quality, claim checking, and hybrid-search concepts.
+- 🧰 **Product engineering:** Python APIs, React interfaces, databases, containers, and CI.
+- ☁️ **Currently exploring:** AWS fundamentals and data-engineering workflows.
 
-> I enjoy building systems, finding where they break, and learning how to make them better.
+> I like systems that can explain what they did, show where they can fail, and improve through testing.
 
-## `current_lab` 🧪
+## 02 / WHAT I'M EXPLORING ⚡
 
-Things I'm spending time exploring:
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 LLM Reliability</h3>
+      <p>Turning model answers into claims, retrieving evidence, checking support, and making uncertainty visible.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ AI Security</h3>
+      <p>Testing prompt injection and jailbreak attempts, evaluating guardrails, and learning from failure cases.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔍 Retrieval & Search</h3>
+      <p>Exploring semantic retrieval, BM25, hybrid search, vector indexes, and evidence-grounded generation.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Full-Stack Systems</h3>
+      <p>Connecting Python and FastAPI backends with React/TypeScript interfaces, databases, Docker, and CI.</p>
+    </td>
+  </tr>
+</table>
 
-| Area | What I'm learning / building |
-|---|---|
-| **LLM reliability** | Claim extraction, evidence retrieval, support checks, and grounded answer repair |
-| **AI security** | Prompt-injection and jailbreak testing, guardrails, and adversarial evaluation |
-| **RAG & search** | Semantic retrieval, hybrid search concepts, FAISS, and evidence quality |
-| **Backend & full stack** | Python, FastAPI, React, TypeScript, APIs, authentication, and testing |
-| **Data & cloud** | SQL, data workflows, PySpark concepts, and AWS fundamentals |
+## 03 / SELECTED PROJECTS 🚀
 
-## `projects` 🚀
+A few projects that reflect the systems I enjoy building. These are evolving projects and prototypes; implementation details and current status live in their respective repositories.
 
-A few projects that represent what I like to work on. Some are evolving prototypes, so check each repository for the latest implementation and status.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔍 MIMIR</h3>
+      <p><strong>Local LLM Answer Verification & Repair</strong></p>
+      <p>A local-first pipeline that checks generated answers against retrieved evidence.</p>
+      <ul>
+        <li>Draft → claim extraction → evidence retrieval.</li>
+        <li>Labels claims Supported, Contradicted, or Unverifiable.</li>
+        <li>Uses evidence to revise an answer and re-check it.</li>
+      </ul>
+      <sub><strong>Stack:</strong> Python · FastAPI · Ollama · PostgreSQL · Wikipedia retrieval</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛡️ <a href="https://github.com/Yuvi-007/AegisBreach">AegisBreach</a></h3>
+      <p><strong>Adversarial LLM Security Evaluation</strong></p>
+      <p>An automated red-teaming benchmark that stress-tests LLM guardrails with adversarial prompt mutations.</p>
+      <ul>
+        <li>Tests attacks mapped to the OWASP Top 10 for LLM Applications.</li>
+        <li>Measures bypass, defense, false-positive, error, and latency metrics.</li>
+        <li>The repository currently reports 474 passing tests and 100% coverage.</li>
+      </ul>
+      <sub><strong>Stack:</strong> Python · FastAPI · NeMo Guardrails · React · TypeScript · Docker · GitHub Actions</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🔐 <a href="https://github.com/Yuvi-007/NeMo-Shield">NeMo-Shield</a></h3>
+      <p><strong>LLM Security Gateway</strong></p>
+      <p>A runtime security gateway built with NVIDIA NeMo Guardrails (Colang 2.x) and FastAPI.</p>
+      <ul>
+        <li>Canonicalizes and screens incoming prompts before model calls.</li>
+        <li>Applies input, dialog, and output rails; scans sensitive output.</li>
+        <li>The repository documents 243 automated tests and an approximately 40 µs deterministic fast path.</li>
+      </ul>
+      <sub><strong>Stack:</strong> FastAPI · NVIDIA NeMo Guardrails · Colang · MongoDB · JWT · React</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎓 ShikshaPath</h3>
+      <p><strong>AI Academic Navigation Platform</strong></p>
+      <p>An academic guidance platform concept designed around student, teacher, and admin workflows.</p>
+      <ul>
+        <li>MVP workflows for students, teachers, and admins.</li>
+        <li>Gemini integration with fallback behavior.</li>
+        <li>Modern full-stack app architecture.</li>
+      </ul>
+      <sub><strong>Stack:</strong> Next.js · TypeScript · Tailwind CSS · Neon · Prisma · Upstash · NextAuth · Gemini</sub>
+    </td>
+  </tr>
+</table>
 
-### 🔍 MIMIR — Local LLM Answer Verification & Repair
+### 📈 <a href="https://github.com/Yuvi-007/stocxview">StocXView</a> — Real-Time Indian Stock & News Sentiment Dashboard
 
-A local-first prototype that checks an LLM answer against retrieved evidence instead of treating the first generated response as the final truth.
-
-- Breaks a draft answer into individual claims.
-- Retrieves supporting context from a local Wikipedia index and live Wikipedia sources.
-- Classifies claims as **Supported**, **Contradicted**, or **Unverifiable**.
-- Uses evidence to produce a revised answer, then checks the result again.
-
-**Stack:** Python · FastAPI · Ollama · PostgreSQL · local retrieval · Wikipedia
-
-### 🛡️ AegisBreach — Adversarial LLM Security Evaluation
-
-A security-focused application for testing prompt-injection and jailbreak defenses, with a web interface for running and reviewing evaluations.
-
-- Built around adversarial prompt testing and guardrail evaluation.
-- Uses a curated evaluation set of **160 prompts**.
-- Includes **470+ automated tests** across the project test suite.
-- Combines an API backend with a React-based evaluation interface and CI checks.
-
-**Stack:** Python · FastAPI · NVIDIA NeMo Guardrails · React · TypeScript · Tailwind CSS · Docker · GitHub Actions
-
-### 🔐 NeMo-Shield — LLM Security Gateway
-
-A prototype gateway that places policy and security checks between an application and an LLM, with an interface for reviewing requests and security events.
-
-- Focuses on prompt-injection, jailbreak, and policy-checking workflows.
-- Uses guardrail flows and structured request logging.
-- Includes authentication and a dashboard-oriented frontend.
-
-**Stack:** FastAPI · NVIDIA NeMo Guardrails · Colang · MongoDB · JWT · React
-
-### 🎓 ShikshaPath — AI Academic Navigation Platform
-
-An academic guidance platform concept designed to help Indian students navigate learning and education decisions through a structured student-facing experience.
-
-- Includes student, teacher, and admin workflows in the MVP.
-- Uses an AI integration with fallback behavior.
-- Built with a modern full-stack web architecture.
-
-**Stack:** Next.js 14 · TypeScript · Tailwind CSS · Neon · Prisma · Upstash · NextAuth · Gemini
+A six-person, five-day Big Data streaming project tracking the Nifty 20. The pipeline brings together Kafka KRaft, PySpark Structured Streaming, MinIO, PostgreSQL, Airflow, FastAPI, and React.
 
 <p align="center">
-  <a href="https://github.com/Yuvi-007?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20Repositories-6D28D9?style=for-the-badge&logo=github" alt="Explore all public repositories" /></a>
+  <a href="https://github.com/Yuvi-007?tab=repositories"><img src="https://img.shields.io/badge/More%20on-GitHub-181717?style=for-the-badge&logo=github" alt="More projects on GitHub" /></a>
 </p>
 
-## `tech_stack` ⚙️
+## 04 / TECH STACK 🧩
 
-Tools and technologies I've used in projects or am actively exploring — not a claim of equal proficiency in every tool.
-
+<p align="center"><strong>LANGUAGES & WEB</strong></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nextjs,tailwind,postgres,mongodb,docker,git,githubactions,linux,vscode&perline=7" alt="Technology icons: Python, Java, JavaScript, TypeScript, React, Next.js, Tailwind, PostgreSQL, MongoDB, Docker, Git, GitHub Actions, Linux, VS Code" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,react,nextjs,tailwind&perline=7" alt="Python, Java, JavaScript, TypeScript, React, Next.js and Tailwind CSS" />
+</p>
+
+<p align="center"><strong>BACKEND, DATA & TOOLING</strong></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,git,githubactions,linux,vscode&perline=7" alt="PostgreSQL, MongoDB, Docker, Git, GitHub Actions, Linux and VS Code" />
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+  <img src="https://img.shields.io/badge/Ollama-111827?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
   <img src="https://img.shields.io/badge/NeMo%20Guardrails-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA NeMo Guardrails" />
   <img src="https://img.shields.io/badge/FAISS-2563EB?style=flat-square" alt="FAISS" />
   <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" />
 </p>
 
-## `github_activity` 📊
+## 05 / GITHUB ACTIVITY 📊
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Yuvi-007&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics for Yuvi-007" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvi-007&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Most-used programming languages on GitHub for Yuvi-007" />
+  <img src="https://streak-stats.demolab.com?user=Yuvi-007&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=22D3EE&currStreakLabel=67E8F9" alt="GitHub contribution streak" width="70%" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Yuvi-007&theme=tokyonight&hide_border=true" alt="GitHub contribution streak for Yuvi-007" />
-</p>
+<p align="center"><sub>The native GitHub contribution graph is shown below this profile README. This section keeps just one compact activity card rather than relying on multiple external statistics embeds.</sub></p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yuvi-007&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph for Yuvi-007" />
-</p>
-
-## `contribution_snake` 🐍
+## 06 / CONTRIBUTION SNAKE 🐍
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuvi-007/Yuvi-007/output/github-contribution-grid-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Yuvi-007/Yuvi-007/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated snake moving through my GitHub contribution graph" src="https://raw.githubusercontent.com/Yuvi-007/Yuvi-007/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Yuvi-007/Yuvi-007/output/github-contribution-grid-snake.svg" alt="Animated snake following my GitHub contribution graph" width="100%" />
   </picture>
 </p>
 
-> **One-time setup:** Create `.github/workflows/snake.yml` in this profile repository and paste the workflow below. Then open **Actions → Generate contribution snake → Run workflow**. The workflow publishes the SVGs to an `output` branch; after its first successful run, the animation above will appear.
+<p align="center"><sub>Generated daily by GitHub Actions. The image appears after the first successful contribution-snake workflow run.</sub></p>
 
-<details>
-<summary>Show the GitHub Actions workflow</summary>
+## 07 / BEYOND THE CODE 🏁
 
-Create this file: `.github/workflows/snake.yml`
+- **Symbiq Hackathon 2025** — 1st Runner-Up among 105 teams.
+- **B.Tech in Computer Science** — 2026 · **PGCP in Big Data Analytics** — C-DAC.
 
-```yaml
-name: Generate contribution snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Publish generated SVGs
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
-
-If the workflow cannot push to the `output` branch, open **Repository → Settings → Actions → General → Workflow permissions** and enable **Read and write permissions**. The workflow also requests `contents: write` explicitly.
-
-</details>
-
-## `connect` 🤝
-
-I'm always interested in learning from other builders, exploring interesting repositories, and exchanging ideas around AI systems and software engineering.
-
-- GitHub: [@Yuvi-007](https://github.com/Yuvi-007)
-- Repositories: [Explore my work](https://github.com/Yuvi-007?tab=repositories)
+## 08 / CONNECT 🤝
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:312E81,100:0B1020&height=120&section=footer&animation=twinkling" alt="Animated blue and purple footer" />
+  <a href="https://github.com/Yuvi-007"><img src="https://img.shields.io/badge/GitHub-Follow%20%40Yuvi--007-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" /></a>
+  <a href="https://github.com/Yuvi-007?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-6D28D9?style=for-the-badge&logo=github" alt="Explore repositories" /></a>
 </p>
 
+<p align="center"><em>Build thoughtfully. Test aggressively. Keep learning.</em></p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,55:172554,100:070B16&height=115&section=footer&animation=twinkling" alt="Purple and blue animated footer" width="100%" />
+</p>
