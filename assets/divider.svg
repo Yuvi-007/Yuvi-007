@@ -1,0 +1,19 @@
+<svg width="900" height="24" viewBox="0 0 900 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pulseLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0" />
+      <stop offset="50%" stop-color="#F59E0B" stop-opacity="1" />
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .sweep { animation: sweep 4.5s linear infinite; }
+      @keyframes sweep {
+        0% { transform: translateX(-220px); }
+        100% { transform: translateX(920px); }
+      }
+    </style>
+  </defs>
+  <line x1="0" y1="12" x2="900" y2="12" stroke="#1E293B" stroke-width="1" />
+  <rect x="0" y="11" width="180" height="2" fill="url(#pulseLine)" class="sweep" />
+  <circle cx="450" cy="12" r="3" fill="#04060A" stroke="#22D3EE" stroke-width="1.5" />
+</svg>
