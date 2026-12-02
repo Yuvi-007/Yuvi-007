@@ -3,10 +3,10 @@
 </div>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/yuvraj-bidarkote-9109043b2/">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
     <img src="https://img.shields.io/badge/COMMS-LINKEDIN-04060A?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=0F172A" alt="LinkedIn" />
   </a>
-  <a href="mailto:yuvrajvbidarkote10@gmail.com">
+  <a href="mailto:YOUR-EMAIL@example.com">
     <img src="https://img.shields.io/badge/TRANSMIT-EMAIL-04060A?style=for-the-badge&logo=gmail&logoColor=F59E0B&labelColor=0F172A" alt="Email" />
   </a>
   <a href="https://github.com/Yuvi-007?tab=repositories">
@@ -116,12 +116,13 @@ Leading a 6-person engineering team building a streaming-and-batch Big Data plat
 ### 📊 LIVE ORBITAL STATS
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Yuvi-007&show_icons=true&bg_color=04060A&title_color=F59E0B&icon_color=22D3EE&text_color=E2E8F0&border_color=1E293B&hide_border=false" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yuvi-007&layout=compact&bg_color=04060A&title_color=F59E0B&text_color=E2E8F0&border_color=1E293B&hide_border=false" />
+  <img src="https://streak-stats.demolab.com?user=Yuvi-007&background=04060A&border=1E293B&ring=F59E0B&fire=F59E0B&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" alt="GitHub Streak" />
 </div>
 
+<br/>
+
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=Yuvi-007&background=04060A&border=1E293B&ring=F59E0B&fire=F59E0B&currStreakLabel=22D3EE&sideLabels=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yuvi-007&bg_color=04060A&color=22D3EE&line=F59E0B&point=F8FAFC&area=true&area_color=22D3EE&hide_border=false&border_color=1E293B" alt="Contribution Activity Graph" width="100%" />
 </div>
 
 <br/>
