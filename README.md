@@ -122,11 +122,5 @@ Leading a 6-person engineering team building a streaming-and-batch Big Data plat
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yuvi-007&bg_color=04060A&color=22D3EE&line=F59E0B&point=F8FAFC&area=true&area_color=22D3EE&hide_border=false&border_color=1E293B" alt="Contribution Activity Graph" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
   <img src="https://raw.githubusercontent.com/Yuvi-007/Yuvi-007/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
 </div>
