@@ -1,12 +1,12 @@
 <img src="./assets/hero.svg" alt="Yuvraj Bidarkote: animated black hole with orbiting rings and twinkling stars" width="100%">
 
-Hi, I'm Yuvraj. I work on LLM security, RAG and evaluation, mostly in Python and FastAPI. I finished my B.Tech in Computer Science in 2026 and I'm looking for an AI Engineer role.
+Hi, I'm Yuvraj. I build secure, reliable AI applications with LLMs and RAG, mostly in Python and FastAPI. I finished my B.Tech in Computer Science in 2026 and I'm looking for an AI Engineer role.
 
 [LinkedIn](https://www.linkedin.com/in/yuvraj-bidarkote-9109043b2/) · [NeMo-Shield live demo](https://nemo-shield.vercel.app)
 
-## I attacked my own guardrail
+## LLM security
 
-I built a security gateway for LLM apps, then a tool to break it. In a live run of 80 attacks and 80 ordinary prompts, **74% of the attacks got past** and none of the ordinary prompts were blocked. Leetspeak was the most effective disguise.
+NeMo-Shield is a security gateway for LLM apps, and AegisBreach is the red-teaming tool I use to test it. In a live run of 80 attacks and 80 ordinary prompts, **74% of the attacks got past** and none of the ordinary prompts were blocked. Leetspeak was the most effective disguise.
 
 | Project | What it does | Links |
 | :--- | :--- | :--- |
