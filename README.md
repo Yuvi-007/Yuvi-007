@@ -1,4 +1,4 @@
-<img src="./assets/banner-3d.webp" alt="Animated 3D wall of hexagonal tiles. Cream prompts pass through, most red attack prompts bounce off and a few leak past. Text: I build LLM guardrails, then attack them." width="100%">
+<img src="./assets/hero.svg" alt="Yuvraj Bidarkote: animated black hole with orbiting rings and twinkling stars" width="100%">
 
 Hi, I'm Yuvraj. I work on LLM security, RAG and evaluation, mostly in Python and FastAPI. I finished my B.Tech in Computer Science in 2026 and I'm looking for an AI Engineer role.
 
