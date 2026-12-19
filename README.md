@@ -21,7 +21,13 @@ NeMo-Shield is a security gateway for LLM apps, and AegisBreach is the red-teami
 
 **Mimir** checks each claim in an LLM answer against evidence and rewrites the ones that don't hold up. It raised hallucination detection on HaluEval from 0.67 to 0.86 AUROC. The repo is private for now.
 
-**[StocXView](https://github.com/Yuvi-007/stocxview)** is a six-person project that streams Nifty 20 prices and news sentiment through Kafka and Spark.
+**[StreamPulse](https://github.com/Yuvi-007/streampulse)** finds buffering in live video streams and moves viewers to a healthy server. On one laptop it handled more than 5,400 events per second for 10 minutes. I led the team.
+
+**[StocXView](https://github.com/Yuvi-007/stocxview)** streams Nifty 20 prices and news sentiment through Kafka and Spark. I led a team of six.
+
+**Data analysis:** [what drives loan default](https://github.com/Yuvi-007/credit-risk-eda) across 307,511 applications, and [2 million e-commerce transactions](https://github.com/Yuvi-007/eda-capstone).
+
+**Web apps:** [ShelterX](https://github.com/Yuvi-007/shelter07) for emergency shelters ([demo](https://shelterx.vercel.app)) and [NestIQ](https://github.com/Yuvi-007/nestiq-real-estate-marketplace), a property marketplace.
 
 ## What I use
 
@@ -29,7 +35,7 @@ NeMo-Shield is a security gateway for LLM apps, and AegisBreach is the red-teami
 | :--- | :--- |
 | **AI** | NVIDIA NeMo Guardrails, RAG, Hugging Face, FAISS, Qdrant |
 | **Backend** | Python, FastAPI, PostgreSQL, MongoDB |
-| **Data** | Kafka, PySpark, Airflow |
+| **Data** | Kafka, PySpark, Airflow, Redis, pandas |
 | **Front end** | React, TypeScript |
 | **Dev tools** | Docker, Git, GitHub Actions, pytest |
 
