@@ -1,43 +1,32 @@
 <img src="./assets/hero.svg" alt="Yuvraj Bidarkote: animated black hole with orbiting rings and twinkling stars" width="100%">
 
-Hi, I'm Yuvraj. I build secure, reliable AI applications with LLMs and RAG, mostly in Python and FastAPI. I finished my B.Tech in Computer Science in 2026 and I'm looking for an AI Engineer role.
+Hi, I'm Yuvraj. I build secure, reliable AI applications with LLMs and RAG, mostly in Python and FastAPI. I finished my B.Tech in Computer Science in 2026 and I'm looking for an AI Engineer role. You can reach me on [LinkedIn](https://www.linkedin.com/in/yuvraj-bidarkote-9109043b2/).
 
-[LinkedIn](https://www.linkedin.com/in/yuvraj-bidarkote-9109043b2/) · [NeMo-Shield live demo](https://nemo-shield.vercel.app)
+### NeMo-Shield and AegisBreach
 
-## LLM security
+[NeMo-Shield](https://github.com/Yuvi-007/NeMo-Shield) sits between an app and its LLM. It turns away prompts that look like attacks and hides emails, card numbers and API keys in the replies. [AegisBreach](https://github.com/Yuvi-007/AegisBreach) is how I test it: it disguises attack prompts and counts how many get through.
 
-NeMo-Shield is a security gateway for LLM apps, and AegisBreach is the red-teaming tool I use to test it. In a live run of 80 attacks and 80 ordinary prompts, **74% of the attacks got past** and none of the ordinary prompts were blocked. Leetspeak was the most effective disguise.
+The first time I ran one against the other, 74% of the attacks got through. I've reworked it since, and now none of them do. But I tuned it on those same prompts, so I also ran it on 8,590 attacks from public collections. It stops about 72% of those, and it still misses most attacks written in other languages.
 
-| Project | What it does | Links |
-| :--- | :--- | :--- |
-| **NeMo-Shield** | Checks every prompt before the model reads it and masks personal data in the reply. Refuses known injection attacks in under 1 ms. 488 tests. | [Code](https://github.com/Yuvi-007/NeMo-Shield) · [Demo](https://nemo-shield.vercel.app) · [50-second video](https://github.com/Yuvi-007/NeMo-Shield/blob/main/docs/assets/nemo-shield-walkthrough.mp4) |
-| **AegisBreach** | Disguises OWASP-based attack prompts, fires them at a guardrail and reports how many get through. 488 tests, 100% coverage. | [Code](https://github.com/Yuvi-007/AegisBreach) · [Results](https://github.com/Yuvi-007/AegisBreach#visual-tour) |
+You can [try to get past it](https://nemo-shield.vercel.app) yourself. It's on a free server, so the first request can take about 50 seconds.
 
 <a href="https://nemo-shield.vercel.app"><img src="https://raw.githubusercontent.com/Yuvi-007/NeMo-Shield/main/docs/assets/preview-3d.webp" alt="A 3D tour of the NeMo-Shield pages" width="100%"></a>
 
-## Other projects
+### Other things I've built
 
-**[RetailEdge](https://github.com/Yuvi-007/retailedge)** answers questions about Indian company filings. Each sentence links to the page and paragraph it came from, and sentences without a source are dropped. Growth rates are worked out in code, so the LLM never does the maths. [46-second video](https://github.com/Yuvi-007/retailedge/blob/main/docs/media/retailedge-walkthrough.mp4)
+- [RetailEdge](https://github.com/Yuvi-007/retailedge) answers questions about Indian company filings and links every sentence to the page it came from. I don't let the LLM do any maths, so growth rates are worked out in code. There's a [short video](https://github.com/Yuvi-007/retailedge/blob/main/docs/media/retailedge-walkthrough.mp4).
+- [StreamPulse](https://github.com/Yuvi-007/streampulse) spots buffering in a live stream and moves viewers to a better server. I led the team. We shut down one of our three Kafka brokers in the middle of a load test and didn't lose an event.
+- [StocXView](https://github.com/Yuvi-007/stocxview) puts Nifty 20 prices next to the mood of the news. Six of us built it in five days, and I led the team.
+- [CareCost](https://github.com/Yuvi-007/carecost-ml-team14) predicts health insurance claims and who is likely to end up in hospital. It was a team project for a C-DAC machine learning hackathon.
+- Mimir checks an LLM's answer against evidence and rewrites the parts that don't hold up. The repo is private for now.
+- [ShelterX](https://github.com/Yuvi-007/shelter07) warns when an emergency shelter is about to fill up. I built it with a teammate, and there's a [demo](https://shelterx.vercel.app).
+- [NestIQ](https://github.com/Yuvi-007/nestiq-real-estate-marketplace) is a property marketplace on the MERN stack.
 
-**Mimir** checks each claim in an LLM answer against evidence and rewrites the ones that don't hold up. It raised hallucination detection on HaluEval from 0.67 to 0.86 AUROC. The repo is private for now.
+I've also done two data analysis projects. One looks at [who defaults on loans](https://github.com/Yuvi-007/credit-risk-eda) (credit score tells you a lot, income very little). The other covers [2 million e-commerce orders](https://github.com/Yuvi-007/eda-capstone), where the brief said two states made 60% of the revenue and the data said 27%.
 
-**[StreamPulse](https://github.com/Yuvi-007/streampulse)** finds buffering in live video streams and moves viewers to a healthy server. On one laptop it handled more than 5,400 events per second for 10 minutes. I led the team.
+### What I work with
 
-**[StocXView](https://github.com/Yuvi-007/stocxview)** streams Nifty 20 prices and news sentiment through Kafka and Spark. I led a team of six.
-
-**Data analysis:** [what drives loan default](https://github.com/Yuvi-007/credit-risk-eda) across 307,511 applications, and [2 million e-commerce transactions](https://github.com/Yuvi-007/eda-capstone).
-
-**Web apps:** [ShelterX](https://github.com/Yuvi-007/shelter07) for emergency shelters ([demo](https://shelterx.vercel.app)) and [NestIQ](https://github.com/Yuvi-007/nestiq-real-estate-marketplace), a property marketplace.
-
-## What I use
-
-| Area | Tools |
-| :--- | :--- |
-| **AI** | NVIDIA NeMo Guardrails, RAG, Hugging Face, FAISS, Qdrant |
-| **Backend** | Python, FastAPI, PostgreSQL, MongoDB |
-| **Data** | Kafka, PySpark, Airflow, Redis, pandas |
-| **Front end** | React, TypeScript |
-| **Dev tools** | Docker, Git, GitHub Actions, pytest |
+Mostly Python, FastAPI, PostgreSQL, MongoDB and Docker. For AI work, NeMo Guardrails, Hugging Face, FAISS and Qdrant. For data, Kafka, PySpark, Airflow, Redis and pandas. React and TypeScript when a project needs a front end.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Yuvi-007/Yuvi-007/output/github-contribution-grid-snake-dark.svg">
