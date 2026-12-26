@@ -1,4 +1,4 @@
-<img src="./assets/hero.svg" alt="Yuvraj Bidarkote: animated black hole with orbiting rings and twinkling stars" width="100%">
+<img src="./assets/claude-game.svg" alt="Yuvraj Bidarkote, AI Engineer. In a pixel game, a small orange Claude character runs, jumps over bugs and hits blocks that show my project names." width="100%">
 
 Hi, I'm Yuvraj. I build secure, reliable AI applications with LLMs and RAG, mostly in Python and FastAPI. I finished my B.Tech in Computer Science in 2026 and I'm looking for an AI Engineer role. You can reach me on [LinkedIn](https://www.linkedin.com/in/yuvraj-bidarkote-9109043b2/).
 
