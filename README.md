@@ -1,4 +1,7 @@
-<img src="./assets/architecture.svg" alt="Yuvraj Bidarkote, AI Engineer. Animated architecture of NeMo-Shield: a small Claude character carries three requests through the gateway, input rail, LLM and output rail. One is allowed, one is blocked at the gateway and one has an email address masked." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/architecture-dark.svg">
+  <img src="./assets/architecture-light.svg" alt="Yuvraj Bidarkote, AI Engineer. Animated architecture of NeMo-Shield: a small Claude character carries three requests between the gateway, input rail, LLM and output rail. One is allowed, one is blocked at the gateway and one has an email address masked." width="100%">
+</picture>
 
 Hi, I'm Yuvraj. I build secure, reliable AI applications with LLMs and RAG, mostly in Python and FastAPI. I finished my B.Tech in Computer Science in 2026 and I'm looking for an AI Engineer role. You can reach me on [LinkedIn](https://www.linkedin.com/in/yuvraj-bidarkote-9109043b2/).
 
